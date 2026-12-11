@@ -51,7 +51,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas e em Ciência de Dados, co
 
 **Stack:** `SQL` `Python` `Google Sheets` `Git`
 
-**Responsabilidades:** Analytics para Marketing de Afiliados, estudos de cohort, dashboards executivos e automação de processos.
+**Responsabilidades:** Análises de CRM e SEO, mensuração de campanhas, estudos de cohort, acompanhamento de KPIs, desenvolvimento de dashboards e automação de processos.
 
 <br>
 
